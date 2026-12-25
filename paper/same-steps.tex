@@ -1,0 +1,149 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{caption}
+\usepackage[round]{natbib}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+\input{tables/numbers.tex}
+% Marks a source known so far only from its abstract or bibliographic record. Delete the mark once the source has been read in full.
+\newcommand{\nf}{\textsuperscript{\dag}}
+
+\title{Same Steps, Different Days: Household Income\\and the Shape of Daily Walking}
+\author{Juhani Merilehto\\[2pt]
+\small University of Turku, Faculty of Technology\\
+\small University of Vaasa, School of Management
+\and Samuli Oja\\[2pt]
+\small Jamk University of Applied Sciences,\\
+\small School of Health and Social Studies, Likes}
+\date{Technical report, exploratory stage. Draft of 25 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Two people can both walk 10\,000 steps and have very different days. We ask whether days with the same number of steps look different in adults with lower and higher household income. The data are wrist accelerometer recordings from the US National Health and Nutrition Examination Survey (NHANES) 2011--2014, limited to adults who average 8\,000--12\,000 steps a day: 581 people and 3\,084 days in the two income groups of the exploration half. At the same steps, age, sex and type of day, the share of steps taken before 9:00 is \MornRegAbs{} percentage points smaller in adults with lower income (95\% interval \MornRegAbsCi), and the middle of their steps falls \MidReg{} hours later. We find no clear difference in evening steps, in the busiest half hour or in the number of active spells. We obtain these answers in three ways: regression on five summaries of the day, functional principal component analysis (FPCA), and flow matching, a recent generative method that produces whole made-up days. Flow matching imitates real days far better than FPCA and recovers planted differences that FPCA misses. For the five summaries, however, plain regression is as accurate and much simpler.
+\end{abstract}
+
+\section{Introduction}
+Step counts reduce a day to one number. Public discussion and much research treat that number as the measure of an active day, but the same total can come from a morning commute, a shift on one's feet or an evening walk. If the shape of the day differs between social groups at the same total, then equal step counts hide unequal days.
+
+Differences in daily activity patterns by income have been seen before. In an analysis of NHANES 2011--2012, \citet{ghosal2025} found that higher income went with more activity from the early morning to the evening and less at night. That analysis did not hold total activity fixed. Our question is narrower: given the same number of steps, are they taken at different times and in a different rhythm?
+
+The question is also a test case for method. A day of minute-level data is a curve, and the standard tool for curves is functional principal component analysis (FPCA). It describes smooth averages well, but walking comes in bursts. Flow matching \citep{lipman2022}\nf{} trains a neural network to turn random noise into realistic samples and can, in principle, generate whole days for given characteristics.\footnote{A dagger (\nf) marks a source consulted so far only through its abstract or bibliographic record.} We ask whether this buys anything over FPCA and over plain regression.
+
+\paragraph{Status of the evidence.} All results come from a random half of the people, set aside for exploration. They were produced before registration and will inform the confirmatory plan. Nothing here has been tested on the locked other half.
+
+\section{Data}
+NHANES participants wore a wrist accelerometer for up to nine calendar days. We use the public minute-level step counts derived from these recordings by \citet{koffman2026}, version 1.0.2, from the random forest version of the \texttt{stepcount} algorithm; \citet{koffman2025}\nf{} compare the available algorithms. Demographic data come from the NHANES public-use files.
+
+\paragraph{Days and people.} A valid day has at least 1\,368 minutes of wear, of which at least 420 awake, and more than 1\,000 steps. We keep adults aged 18 or older with at least three valid days, known income, and an average of 8\,000--12\,000 steps on valid days. A fixed hash of the participant number assigns half of them to exploration: 901 people with 4\,749 days.
+
+\paragraph{Income groups.} Lower income means a family income below 1.30 times the federal poverty line, and higher income at least 3.50 times. The groups hold 287 and 294 people. They average 9\,936 and 10\,243 steps a day. The lower-income group is younger (43.4 against 49.1 years on average) and has slightly fewer men (38\% against 41\%).
+
+\paragraph{Shape of the day.} Each day becomes 144 ten-minute step counts, summarised in five ways: the share of steps before 9:00, the share after 18:00, the average clock time of the steps (the middle), the share taken in the busiest half hour, and the number of ten-minute spells with at least 100 steps.
+
+\section{Methods}
+All three methods compare lower with higher income at the same daily steps, age, sex and weekday or weekend.
+\begin{description}
+\item[Regression.] One linear regression per summary, with squared terms for steps and age. It does not model the day itself.
+\item[FPCA.] The square root of the day curve is smoothed and reduced to the components that explain 95\% of its variation. The component scores are regressed on the characteristics, with coefficients that may differ by income group, and days are rebuilt with residuals drawn at random within the group.
+\item[Flow matching.] A convolutional network learns to turn noise into days, given the characteristics and income group. For each real day we then generate two made-up days from the same noise, one per income group.
+\end{description}
+Generated days are scaled to the step total of the real day they stand for, so that only the shape can differ. Intervals come from drawing people with replacement 25 times and refitting every model, and use $\pm1.96$ standard deviations of the estimates. NHANES survey weights are not used, so the results describe this sample and not the US population.
+
+\paragraph{Realism.} Each generator learns from half of the people. A gradient-boosted classifier then tries to tell the made-up days from real days of the other half. An area under the curve (AUC) of 0.5 means that it cannot, and 1 that it always can.
+
+\paragraph{Simulation with a known answer.} In \SimReps{} repetitions, the 901 people are divided into two made-up groups whose membership depends on age and sex. The days of one group are left alone, moved half an hour earlier, or made burstier by collecting half of each hour's steps in a single ten-minute spell. The true difference is then known for each summary. Real income is not used.
+
+\section{Results}
+\subsection{Fewer early steps with lower income}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/same_steps.png}
+\caption{\textbf{At the same number of steps, lower-income days start later.} (a) Average day by income group, with 95\% bands. (b) Adjusted difference between the groups in five summaries of the day, in standard deviations between days, with 95\% intervals. (c) Share of a planted difference that each method recovers in the simulation. Marks are means over \SimReps{} repetitions and bars are $\pm1.96$ standard deviations. (d) One made-up day of about 10\,000 steps from each generator.}
+\label{fig:main}
+\end{figure}
+
+The average days separate in the morning (Figure~\ref{fig:main}a). From about 6:00 to 10:00, adults with higher income walk more; for most of the rest of the day the bands overlap. With regression, the share of steps before 9:00 differs by \MornReg{} points (\MornRegCi), against an average of 16.8\%. The middle of the day's steps is \MidReg{} hours later (\MidRegCi), or about 14 minutes. The other three summaries show no clear difference (Table~\ref{tab:effects}). The three methods agree on direction and roughly on size.
+
+\begin{table}[t]
+\centering
+\caption{Lower minus higher income at the same steps, age, sex and type of day, with 95\% intervals.}
+\label{tab:effects}
+\small
+\begin{tabular}{@{}lrlll@{}}
+\toprule
+Summary & Average & Regression & FPCA & Flow matching\\
+\midrule
+\input{tables/effects.tex}
+\end{tabular}
+\end{table}
+
+\subsection{Realistic days}
+FPCA produces smooth waves, whereas flow matching produces the irregular bursts of real walking (Figure~\ref{fig:main}d). The classifier separates FPCA days from real ones almost perfectly (AUC \AucPca) and flow matching days hardly at all (AUC \AucFlow). In real days, \ZeroReal\% of ten-minute periods have practically no steps. Flow matching gives \ZeroFlow\% and FPCA \ZeroPca\% (Table~\ref{tab:realism}).
+
+\begin{table}[t]
+\centering
+\caption{Step counts in ten-minute periods, and the ability of a classifier to tell made-up days from real ones (AUC; 0.5 means not at all).}
+\label{tab:realism}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& Without steps (\%) & 75th percentile & 95th percentile & 99th percentile & AUC\\
+\midrule
+\input{tables/realism.tex}
+\end{tabular}
+\end{table}
+
+\subsection{Known-answer test}
+All methods recover a day moved half an hour earlier, FPCA with the largest error (Table~\ref{tab:sim}). Burstiness separates them. The planted change is \BurstTruth{} active spells; flow matching reports \BurstFlow{} and FPCA \BurstPca. For the busiest half hour, the truth is \HalfTruth{} points, flow matching reports \HalfFlow{} and FPCA \HalfPca, with the wrong sign. The smoothing step removes the very feature in question.
+
+Regression recovers every planted difference with little bias. Its errors are about the same size as those of flow matching, sometimes slightly larger and sometimes slightly smaller.
+
+\begin{table}[t]
+\centering
+\caption{Simulation, \SimReps{} repetitions. True difference, bias and root mean squared error (RMSE), in the unit of each summary.}
+\label{tab:sim}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+& & & \multicolumn{2}{c}{Regression} & \multicolumn{2}{c}{FPCA} & \multicolumn{2}{c}{Flow matching}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Scenario & Summary & Truth & Bias & RMSE & Bias & RMSE & Bias & RMSE\\
+\midrule
+\input{tables/simulation.tex}
+\end{tabular}
+\end{table}
+
+\section{Discussion}
+Among adults with similar step counts, those with lower income take fewer of their steps early in the morning. The likely explanations are mundane: working hours, shift work, unemployment, commuting and caring duties. Our data include none of these in the model, so the difference should not be read as an effect of money. It does show that equal step totals can conceal different days, which matters for advice that assumes a free morning.
+
+On method, the result is mixed. If the aim is a realistic day, flow matching is clearly better than FPCA. If the aim is a difference in a few chosen summaries, regression gives the same answer in a fraction of a second. A generative model earns its cost only when the summaries are not known in advance or when whole days are needed, for instance to share realistic data without sharing real people's days. We have not tested whether the generated days protect privacy.
+
+\subsection*{Limitations}
+\begin{itemize}
+\item The results are exploratory and unregistered, and no correction was made for looking at five summaries.
+\item The sample is restricted to people who average 8\,000--12\,000 steps and wore the device almost continuously. It does not represent all adults, and survey weights were not applied.
+\item Employment and working hours are not adjusted for.
+\item Step counts from the wrist are estimates and depend on the algorithm. Only one algorithm was used.
+\item Intervals rest on 25 resamples and the simulation on \SimReps{} repetitions, because each flow matching fit takes time. Both numbers should be larger in the confirmatory study.
+\item The FPCA variant smooths the curves first, as is usual. Variants for bursty or count data may do better.
+\end{itemize}
+
+\section{Reproducibility and ethics}
+The repository contains the code, the result files behind every estimate and a script that writes this report's tables from them. The split between exploration and confirmation is a deterministic hash, so it can be verified. Computations ran on one NVIDIA RTX~4070 with PyTorch 2.16.0.
+
+NHANES data are public and carry no direct identifiers, and we made no attempt to identify participants. The repository holds group-level results and made-up days only. The research is non-commercial. Analysis code and text were drafted with the assistance of an AI system (Claude, Anthropic); the authors are responsible for the content.
+\setlength{\bibsep}{4pt}
+{\small
+\bibliographystyle{plainnat}
+\bibliography{references}}
+\end{document}

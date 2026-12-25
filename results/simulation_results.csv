@@ -1,0 +1,901 @@
+rep,world,method,shape,truth,est
+0,no difference,direct regression,before 9 (% of steps),0.0,0.5580964629626124
+0,no difference,direct regression,after 18 (% of steps),0.0,0.1500780337123896
+0,no difference,direct regression,middle of the day's steps (hour),0.0,-0.0286002012147235
+0,no difference,direct regression,best half hour (% of steps),0.0,0.0443591569967582
+0,no difference,direct regression,active ten-minute spells (count),0.0,-0.2179433131835011
+0,no difference,functional PCA,before 9 (% of steps),0.0,0.5212567531694915
+0,no difference,functional PCA,after 18 (% of steps),0.0,0.4570754649824099
+0,no difference,functional PCA,middle of the day's steps (hour),0.0,-0.0169807608250773
+0,no difference,functional PCA,best half hour (% of steps),0.0,-0.0932513488189563
+0,no difference,functional PCA,active ten-minute spells (count),0.0,-0.2126763529164034
+0,no difference,flow matching,before 9 (% of steps),0.0,0.3617045538712842
+0,no difference,flow matching,after 18 (% of steps),0.0,0.1540375666860667
+0,no difference,flow matching,middle of the day's steps (hour),0.0,-0.0227477114092177
+0,no difference,flow matching,best half hour (% of steps),0.0,-0.0279109137503115
+0,no difference,flow matching,active ten-minute spells (count),0.0,0.0027374184038745
+0,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.5503788061111363
+0,half an hour earlier,direct regression,after 18 (% of steps),-2.407621482352277,-2.1941547557912693
+0,half an hour earlier,direct regression,middle of the day's steps (hour),-0.3245127412330921,-0.3383059641959898
+0,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151,0.0426341688334175
+0,half an hour earlier,direct regression,active ten-minute spells (count),0.0,-0.2179433131835011
+0,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,2.8090624928939003
+0,half an hour earlier,functional PCA,after 18 (% of steps),-2.407621482352277,-2.1205896452704924
+0,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.3245127412330921,-0.3774745042460874
+0,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151,-0.0859544055992681
+0,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,-0.2288902926931985
+0,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.5726622252069884
+0,half an hour earlier,flow matching,after 18 (% of steps),-2.407621482352277,-2.08578366502035
+0,half an hour earlier,flow matching,middle of the day's steps (hour),-0.3245127412330921,-0.3402264075422712
+0,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151,0.0318031059663912
+0,half an hour earlier,flow matching,active ten-minute spells (count),0.0,-0.0326384502000421
+0,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,0.5580964741024488
+0,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,0.1500780195292049
+0,burstier,direct regression,middle of the day's steps (hour),-0.0001038676891038,-0.0282476994125261
+0,burstier,direct regression,best half hour (% of steps),1.444647053595001,1.4631704169703472
+0,burstier,direct regression,active ten-minute spells (count),-6.572331017056222,-6.790119518897696
+0,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,0.5664905728529908
+0,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,0.7342723314374282
+0,burstier,functional PCA,middle of the day's steps (hour),-0.0001038676891038,-0.003466028374919
+0,burstier,functional PCA,best half hour (% of steps),1.444647053595001,-0.6998130458122609
+0,burstier,functional PCA,active ten-minute spells (count),-6.572331017056222,0.2800589597810065
+0,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,0.4391775681039461
+0,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,0.0571190079080768
+0,burstier,flow matching,middle of the day's steps (hour),-0.0001038676891038,-0.024680260550466
+0,burstier,flow matching,best half hour (% of steps),1.444647053595001,1.369798228207955
+0,burstier,flow matching,active ten-minute spells (count),-6.572331017056222,-6.789218782901664
+1,no difference,direct regression,before 9 (% of steps),0.0,0.3247350371816717
+1,no difference,direct regression,after 18 (% of steps),0.0,-0.9496020752481924
+1,no difference,direct regression,middle of the day's steps (hour),0.0,-0.1275545872616334
+1,no difference,direct regression,best half hour (% of steps),0.0,-0.0681719727257267
+1,no difference,direct regression,active ten-minute spells (count),0.0,-0.1140236548117621
+1,no difference,functional PCA,before 9 (% of steps),0.0,0.5610751624017456
+1,no difference,functional PCA,after 18 (% of steps),0.0,-0.8282492951980968
+1,no difference,functional PCA,middle of the day's steps (hour),0.0,-0.1278762390502395
+1,no difference,functional PCA,best half hour (% of steps),0.0,0.0781320236844063
+1,no difference,functional PCA,active ten-minute spells (count),0.0,-0.0768582859549378
+1,no difference,flow matching,before 9 (% of steps),0.0,0.3032720626277592
+1,no difference,flow matching,after 18 (% of steps),0.0,-0.4518645256869449
+1,no difference,flow matching,middle of the day's steps (hour),0.0,-0.0867346463968813
+1,no difference,flow matching,best half hour (% of steps),0.0,0.0425735986321619
+1,no difference,flow matching,active ten-minute spells (count),0.0,-0.142345757001474
+1,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.4312884121591978
+1,half an hour earlier,direct regression,after 18 (% of steps),-2.407621482352277,-3.180538433732557
+1,half an hour earlier,direct regression,middle of the day's steps (hour),-0.3245127412330921,-0.4367142086602811
+1,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151,-0.0682483564545452
+1,half an hour earlier,direct regression,active ten-minute spells (count),0.0,-0.1140236548117621
+1,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,2.9359058200079327
+1,half an hour earlier,functional PCA,after 18 (% of steps),-2.407621482352277,-3.279629008437368
+1,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.3245127412330921,-0.4881298228279637
+1,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151,0.056298905967127
+1,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,-0.0764371446620341
+1,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.6604638831023184
+1,half an hour earlier,flow matching,after 18 (% of steps),-2.407621482352277,-2.8459766781515965
+1,half an hour earlier,flow matching,middle of the day's steps (hour),-0.3245127412330921,-0.4295572735753921
+1,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151,0.0734086697822739
+1,half an hour earlier,flow matching,active ten-minute spells (count),0.0,-0.1703516529795746
+1,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,0.324735017894001
+1,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,-0.9496020313841198
+1,burstier,direct regression,middle of the day's steps (hour),0.0003716150552824,-0.1267869953073759
+1,burstier,direct regression,best half hour (% of steps),1.4486762792245729,1.3941665554894516
+1,burstier,direct regression,active ten-minute spells (count),-6.553590229522005,-6.620652235007517
+1,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,0.6365119626701987
+1,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,-0.564894090143117
+1,burstier,functional PCA,middle of the day's steps (hour),0.0003716150552824,-0.1175486468646035
+1,burstier,functional PCA,best half hour (% of steps),1.4486762792245729,-0.6268911788945837
+1,burstier,functional PCA,active ten-minute spells (count),-6.553590229522005,0.4664139818909244
+1,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,0.2948759130215399
+1,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,-0.7515760989627556
+1,burstier,flow matching,middle of the day's steps (hour),0.0003716150552824,-0.111382421314787
+1,burstier,flow matching,best half hour (% of steps),1.4486762792245729,1.307021648290306
+1,burstier,flow matching,active ten-minute spells (count),-6.553590229522005,-6.667719519898927
+2,no difference,direct regression,before 9 (% of steps),0.0,0.5226782859496018
+2,no difference,direct regression,after 18 (% of steps),0.0,0.2634248040069806
+2,no difference,direct regression,middle of the day's steps (hour),0.0,-0.031161427910311235
+2,no difference,direct regression,best half hour (% of steps),0.0,-0.27670732347156296
+2,no difference,direct regression,active ten-minute spells (count),0.0,0.2958718496610231
+2,no difference,functional PCA,before 9 (% of steps),0.0,-0.21547306488467308
+2,no difference,functional PCA,after 18 (% of steps),0.0,0.9740413430001341
+2,no difference,functional PCA,middle of the day's steps (hour),0.0,0.08567419101504614
+2,no difference,functional PCA,best half hour (% of steps),0.0,-0.3708415707726365
+2,no difference,functional PCA,active ten-minute spells (count),0.0,0.3438618656559276
+2,no difference,flow matching,before 9 (% of steps),0.0,0.6021063496393235
+2,no difference,flow matching,after 18 (% of steps),0.0,0.24782343764266687
+2,no difference,flow matching,middle of the day's steps (hour),0.0,-0.039586971993966026
+2,no difference,flow matching,best half hour (% of steps),0.0,-0.21881467402308827
+2,no difference,flow matching,active ten-minute spells (count),0.0,0.2337334175615919
+2,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.5039682535748176
+2,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.1053314669862973
+2,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.3440800834399803
+2,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,-0.2770064079264759
+2,half an hour earlier,direct regression,active ten-minute spells (count),0.0,0.2958718496610231
+2,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,1.984169820694655
+2,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-1.8097245765751555
+2,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.286298397192493
+2,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,-0.3914437531595811
+2,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,0.36702463676563485
+2,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.7221219734609923
+2,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-1.9367636037500022
+2,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.3515021844565054
+2,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,-0.13694901555521738
+2,half an hour earlier,flow matching,active ten-minute spells (count),0.0,0.17182564750473783
+2,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,0.5226782844270841
+2,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,0.2634248019152059
+2,burstier,direct regression,middle of the day's steps (hour),0.0013537008388312835,-0.03190360324621165
+2,burstier,direct regression,best half hour (% of steps),1.4699884342169627,1.2002059202939503
+2,burstier,direct regression,active ten-minute spells (count),-6.550221099178774,-6.3949497925454555
+2,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,-0.08444375409334899
+2,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,1.1466146296650843
+2,burstier,functional PCA,middle of the day's steps (hour),0.0013537008388312835,0.08976528146946747
+2,burstier,functional PCA,best half hour (% of steps),1.4699884342169627,-0.9368467215439198
+2,burstier,functional PCA,active ten-minute spells (count),-6.550221099178774,0.6687723731311855
+2,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,0.14825465256234882
+2,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,0.5460992103609327
+2,burstier,flow matching,middle of the day's steps (hour),0.0013537008388312835,0.02095826739417084
+2,burstier,flow matching,best half hour (% of steps),1.4699884342169627,1.1973931439669312
+2,burstier,flow matching,active ten-minute spells (count),-6.550221099178774,-6.383028005895978
+3,no difference,direct regression,before 9 (% of steps),0.0,-1.195395337536318
+3,no difference,direct regression,after 18 (% of steps),0.0,0.4936039161546931
+3,no difference,direct regression,middle of the day's steps (hour),0.0,0.09359635434904828
+3,no difference,direct regression,best half hour (% of steps),0.0,-0.21975932690918565
+3,no difference,direct regression,active ten-minute spells (count),0.0,0.35104162043190457
+3,no difference,functional PCA,before 9 (% of steps),0.0,-1.187422894232404
+3,no difference,functional PCA,after 18 (% of steps),0.0,0.9860158309584903
+3,no difference,functional PCA,middle of the day's steps (hour),0.0,0.13825482637578607
+3,no difference,functional PCA,best half hour (% of steps),0.0,-0.33207284591851793
+3,no difference,functional PCA,active ten-minute spells (count),0.0,0.3392293114339861
+3,no difference,flow matching,before 9 (% of steps),0.0,-1.2756322923771142
+3,no difference,flow matching,after 18 (% of steps),0.0,0.3523363448989106
+3,no difference,flow matching,middle of the day's steps (hour),0.0,0.11130667603888995
+3,no difference,flow matching,best half hour (% of steps),0.0,-0.1551682256121459
+3,no difference,flow matching,active ten-minute spells (count),0.0,0.15034744156664562
+3,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,0.9217812292922916
+3,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-1.8862136516023493
+3,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.22770357685991655
+3,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,-0.21995817260916423
+3,half an hour earlier,direct regression,active ten-minute spells (count),0.0,0.35104162043190457
+3,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,1.1616003198278113
+3,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-1.6649355470309761
+3,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.23022776970664538
+3,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,-0.3319277030123661
+3,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,0.3108022741629817
+3,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,1.1292459292370918
+3,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-1.960556422162259
+3,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.23038781956733315
+3,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,-0.03273177719135486
+3,half an hour earlier,flow matching,active ten-minute spells (count),0.0,0.12781638239629395
+3,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,-1.195395325612143
+3,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,0.4936039206078072
+3,burstier,direct regression,middle of the day's steps (hour),-0.0009398069764092668,0.09258956659766139
+3,burstier,direct regression,best half hour (% of steps),1.4315017542087183,1.1929053563687302
+3,burstier,direct regression,active ten-minute spells (count),-6.592545799115603,-6.45017876168893
+3,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,-1.1152711179326928
+3,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,1.2726170395539298
+3,burstier,functional PCA,middle of the day's steps (hour),-0.0009398069764092668,0.15813722545444545
+3,burstier,functional PCA,best half hour (% of steps),1.4315017542087183,-0.9883370990138779
+3,burstier,functional PCA,active ten-minute spells (count),-6.592545799115603,0.8361760370604338
+3,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,-1.0975056006899522
+3,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,0.3355935652847842
+3,burstier,flow matching,middle of the day's steps (hour),-0.0009398069764092668,0.08142454365717272
+3,burstier,flow matching,best half hour (% of steps),1.4315017542087183,1.1516399829989168
+3,burstier,flow matching,active ten-minute spells (count),-6.592545799115603,-6.535060012634239
+4,no difference,direct regression,before 9 (% of steps),0.0,0.7537024617535393
+4,no difference,direct regression,after 18 (% of steps),0.0,-0.031027605007740183
+4,no difference,direct regression,middle of the day's steps (hour),0.0,-0.06767256258720566
+4,no difference,direct regression,best half hour (% of steps),0.0,0.0591430659812259
+4,no difference,direct regression,active ten-minute spells (count),0.0,0.11393703586755854
+4,no difference,functional PCA,before 9 (% of steps),0.0,0.8664925139266132
+4,no difference,functional PCA,after 18 (% of steps),0.0,0.20847626602529548
+4,no difference,functional PCA,middle of the day's steps (hour),0.0,-0.03525346334618283
+4,no difference,functional PCA,best half hour (% of steps),0.0,0.1029544548907637
+4,no difference,functional PCA,active ten-minute spells (count),0.0,-0.0033691303432301536
+4,no difference,flow matching,before 9 (% of steps),0.0,0.4236931178504179
+4,no difference,flow matching,after 18 (% of steps),0.0,-0.21148520110738714
+4,no difference,flow matching,middle of the day's steps (hour),0.0,-0.04034805425384324
+4,no difference,flow matching,best half hour (% of steps),0.0,-0.09609219367726464
+4,no difference,flow matching,active ten-minute spells (count),0.0,0.14403032217308906
+4,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,3.029789293015214
+4,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.431806517415319
+4,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.4073378562600908
+4,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,0.05831722312253669
+4,half an hour earlier,direct regression,active ten-minute spells (count),0.0,0.11393703586755854
+4,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,3.27576103266354
+4,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-2.447631201225401
+4,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.413298161568952
+4,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,0.08217942074759978
+4,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,0.014108233312276269
+4,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.925589011995567
+4,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.6628956760263156
+4,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.40290588275497
+4,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,0.032673731786242444
+4,half an hour earlier,flow matching,active ten-minute spells (count),0.0,0.10781217098336492
+4,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,0.7537024850464286
+4,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,-0.031027625395391875
+4,burstier,direct regression,middle of the day's steps (hour),0.0007044311124522861,-0.0679357079032413
+4,burstier,direct regression,best half hour (% of steps),1.4718446426892642,1.513195288626801
+4,burstier,direct regression,active ten-minute spells (count),-6.542640555906507,-6.497529836650477
+4,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,0.9326133430800764
+4,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,0.5153973066874165
+4,burstier,functional PCA,middle of the day's steps (hour),0.0007044311124522861,-0.021745062697507155
+4,burstier,functional PCA,best half hour (% of steps),1.4718446426892642,-0.5922898019758298
+4,burstier,functional PCA,active ten-minute spells (count),-6.542640555906507,0.48052221520320065
+4,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,0.77672626680247
+4,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,0.24925101906229635
+4,burstier,flow matching,middle of the day's steps (hour),0.0007044311124522861,-0.04584813897289304
+4,burstier,flow matching,best half hour (% of steps),1.4718446426892642,1.3759261941843857
+4,burstier,flow matching,active ten-minute spells (count),-6.542640555906507,-6.452937460518004
+5,no difference,direct regression,before 9 (% of steps),0.0,0.543086027843121
+5,no difference,direct regression,after 18 (% of steps),0.0,-0.22408309937152499
+5,no difference,direct regression,middle of the day's steps (hour),0.0,-0.08867925740581972
+5,no difference,direct regression,best half hour (% of steps),0.0,-0.026251121970498337
+5,no difference,direct regression,active ten-minute spells (count),0.0,0.3254719176441387
+5,no difference,functional PCA,before 9 (% of steps),0.0,0.40080760139262755
+5,no difference,functional PCA,after 18 (% of steps),0.0,-0.291795843911655
+5,no difference,functional PCA,middle of the day's steps (hour),0.0,-0.0877654875028294
+5,no difference,functional PCA,best half hour (% of steps),0.0,-0.0862850509559627
+5,no difference,functional PCA,active ten-minute spells (count),0.0,-0.04864181933038535
+5,no difference,flow matching,before 9 (% of steps),0.0,0.6644270089678382
+5,no difference,flow matching,after 18 (% of steps),0.0,-0.6661343693856313
+5,no difference,flow matching,middle of the day's steps (hour),0.0,-0.1234500808713272
+5,no difference,flow matching,best half hour (% of steps),0.0,-0.23036719590334467
+5,no difference,flow matching,active ten-minute spells (count),0.0,0.3527058328069067
+5,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.6733744685439906
+5,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.6276360912481453
+5,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.40553716979145443
+5,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,-0.02757129466375971
+5,half an hour earlier,direct regression,active ten-minute spells (count),0.0,0.3254719176441387
+5,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,2.9372289101303504
+5,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-3.0028469172046437
+5,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.4610256057856112
+5,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,-0.08963256588284678
+5,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,-0.05853863971362392
+5,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,3.1165194399325733
+5,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.9749414362255306
+5,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.4607317715857583
+5,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,-0.19292776812927886
+5,half an hour earlier,flow matching,active ten-minute spells (count),0.0,0.35186355022109916
+5,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,0.5430860482561387
+5,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,-0.2240831398246778
+5,burstier,direct regression,middle of the day's steps (hour),0.0007620510995871294,-0.08827370943233526
+5,burstier,direct regression,best half hour (% of steps),1.458150799734739,1.3577013984646458
+5,burstier,direct regression,active ten-minute spells (count),-6.5695935986523475,-6.313237921018667
+5,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,0.47034318160487804
+5,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,-0.03176196904347033
+5,burstier,functional PCA,middle of the day's steps (hour),0.0007620510995871294,-0.07094791628065521
+5,burstier,functional PCA,best half hour (% of steps),1.458150799734739,-0.7692626760923612
+5,burstier,functional PCA,active ten-minute spells (count),-6.5695935986523475,0.4668351231838282
+5,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,0.8423025812055408
+5,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,-0.5165592204911518
+5,burstier,flow matching,middle of the day's steps (hour),0.0007620510995871294,-0.12018390369131286
+5,burstier,flow matching,best half hour (% of steps),1.458150799734739,1.0555042291386867
+5,burstier,flow matching,active ten-minute spells (count),-6.5695935986523475,-6.2867972204674665
+6,no difference,direct regression,before 9 (% of steps),0.0,0.2471215645430147
+6,no difference,direct regression,after 18 (% of steps),0.0,0.9711748435205079
+6,no difference,direct regression,middle of the day's steps (hour),0.0,0.02847820131213534
+6,no difference,direct regression,best half hour (% of steps),0.0,-0.30218878129088533
+6,no difference,direct regression,active ten-minute spells (count),0.0,0.2795332358361064
+6,no difference,functional PCA,before 9 (% of steps),0.0,-0.24457086635470085
+6,no difference,functional PCA,after 18 (% of steps),0.0,1.9321073314291686
+6,no difference,functional PCA,middle of the day's steps (hour),0.0,0.14543216272830936
+6,no difference,functional PCA,best half hour (% of steps),0.0,-0.31915615206111786
+6,no difference,functional PCA,active ten-minute spells (count),0.0,0.5887555274794694
+6,no difference,flow matching,before 9 (% of steps),0.0,-0.03796340281964276
+6,no difference,flow matching,after 18 (% of steps),0.0,0.9639484497976168
+6,no difference,flow matching,middle of the day's steps (hour),0.0,0.06510491812590168
+6,no difference,flow matching,best half hour (% of steps),0.0,-0.29624261267080615
+6,no difference,flow matching,active ten-minute spells (count),0.0,0.23436512950094757
+6,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,1.9960257305082763
+6,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-1.404871827115142
+6,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.27402275472562165
+6,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,-0.30367229617771496
+6,half an hour earlier,direct regression,active ten-minute spells (count),0.0,0.2795332358361064
+6,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,1.9122077957088588
+6,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-0.7001615445988156
+6,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.21082696768076892
+6,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,-0.31591207714658903
+6,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,0.5567487892187829
+6,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.269073899665716
+6,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-1.323705383496634
+6,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.26873809604864934
+6,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,-0.2290701998312515
+6,half an hour earlier,flow matching,active ten-minute spells (count),0.0,0.27963781848810276
+6,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,0.24712156252653383
+6,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,0.9711748393956182
+6,burstier,direct regression,middle of the day's steps (hour),0.001281968896376888,0.028994716110812644
+6,burstier,direct regression,best half hour (% of steps),1.4475214161955474,1.150270081039866
+6,burstier,direct regression,active ten-minute spells (count),-6.56538218572331,-6.376195228403771
+6,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,-0.188899791128207
+6,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,2.1150011810198635
+6,burstier,functional PCA,middle of the day's steps (hour),0.001281968896376888,0.15484867959916104
+6,burstier,functional PCA,best half hour (% of steps),1.4475214161955474,-0.9104328803875982
+6,burstier,functional PCA,active ten-minute spells (count),-6.56538218572331,0.9705201094967362
+6,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,-0.07765091921034556
+6,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,1.1501824633943316
+6,burstier,flow matching,middle of the day's steps (hour),0.001281968896376888,0.0792402654093936
+6,burstier,flow matching,best half hour (% of steps),1.4475214161955474,1.0084724636779632
+6,burstier,flow matching,active ten-minute spells (count),-6.56538218572331,-6.505790692777427
+7,no difference,direct regression,before 9 (% of steps),0.0,-0.9292304094581226
+7,no difference,direct regression,after 18 (% of steps),0.0,0.5202585039964742
+7,no difference,direct regression,middle of the day's steps (hour),0.0,0.08165519112146055
+7,no difference,direct regression,best half hour (% of steps),0.0,-0.09214754429814569
+7,no difference,direct regression,active ten-minute spells (count),0.0,0.299558432588805
+7,no difference,functional PCA,before 9 (% of steps),0.0,-1.4643353405966706
+7,no difference,functional PCA,after 18 (% of steps),0.0,0.6189478391762814
+7,no difference,functional PCA,middle of the day's steps (hour),0.0,0.11496169344370409
+7,no difference,functional PCA,best half hour (% of steps),0.0,0.03036951532253485
+7,no difference,functional PCA,active ten-minute spells (count),0.0,0.014318803958728154
+7,no difference,flow matching,before 9 (% of steps),0.0,-0.8183794220006916
+7,no difference,flow matching,after 18 (% of steps),0.0,0.45171413715751135
+7,no difference,flow matching,middle of the day's steps (hour),0.0,0.0834659645768075
+7,no difference,flow matching,best half hour (% of steps),0.0,-0.15473604934628044
+7,no difference,flow matching,active ten-minute spells (count),0.0,0.1269740998104864
+7,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,1.1570688286353619
+7,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-1.9818526816840922
+7,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.24807839968742357
+7,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,-0.09160279068772713
+7,half an hour earlier,direct regression,active ten-minute spells (count),0.0,0.299558432588805
+7,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,0.934043639543402
+7,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-2.1467385918938255
+7,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.2671523682095044
+7,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,0.029456658697872153
+7,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,0.014529374605180037
+7,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,1.3281805182405249
+7,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-1.8580669631164686
+7,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.2413508528614849
+7,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,-0.07940496465289817
+7,half an hour earlier,flow matching,active ten-minute spells (count),0.0,0.1724573594440935
+7,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,-0.9292304121217609
+7,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,0.5202585048039504
+7,burstier,direct regression,middle of the day's steps (hour),0.000785691155149888,0.08177276015246164
+7,burstier,direct regression,best half hour (% of steps),1.456383754995581,1.4200721927353968
+7,burstier,direct regression,active ten-minute spells (count),-6.556117077279427,-6.387486207980022
+7,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,-1.4630179538313404
+7,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,0.8362436953979887
+7,burstier,functional PCA,middle of the day's steps (hour),0.000785691155149888,0.12904461236337794
+7,burstier,functional PCA,best half hour (% of steps),1.456383754995581,-0.6665520140532205
+7,burstier,functional PCA,active ten-minute spells (count),-6.556117077279427,0.5563276479258792
+7,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,-0.9389973944351119
+7,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,0.5903975884313616
+7,burstier,flow matching,middle of the day's steps (hour),0.000785691155149888,0.07834578912546157
+7,burstier,flow matching,best half hour (% of steps),1.456383754995581,1.2471535550575177
+7,burstier,flow matching,active ten-minute spells (count),-6.556117077279427,-6.487049905243209
+8,no difference,direct regression,before 9 (% of steps),0.0,-0.1352133842265818
+8,no difference,direct regression,after 18 (% of steps),0.0,-0.4488399730218473
+8,no difference,direct regression,middle of the day's steps (hour),0.0,-0.01857971885093188
+8,no difference,direct regression,best half hour (% of steps),0.0,0.13654636054432023
+8,no difference,direct regression,active ten-minute spells (count),0.0,-0.16066431785533763
+8,no difference,functional PCA,before 9 (% of steps),0.0,-0.33534813413149406
+8,no difference,functional PCA,after 18 (% of steps),0.0,0.29915847104206467
+8,no difference,functional PCA,middle of the day's steps (hour),0.0,0.05392687675130637
+8,no difference,functional PCA,best half hour (% of steps),0.0,0.03137241884239411
+8,no difference,functional PCA,active ten-minute spells (count),0.0,0.0410612760581175
+8,no difference,flow matching,before 9 (% of steps),0.0,-0.03914067720268346
+8,no difference,flow matching,after 18 (% of steps),0.0,-0.0798540528472011
+8,no difference,flow matching,middle of the day's steps (hour),0.0,-0.00033506706668030514
+8,no difference,flow matching,best half hour (% of steps),0.0,0.12883587161921706
+8,no difference,flow matching,active ten-minute spells (count),0.0,-0.12065698041692988
+8,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.1536356653606776
+8,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.8058935848649385
+8,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.3557891670551494
+8,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,0.135995120242954
+8,half an hour earlier,direct regression,active ten-minute spells (count),0.0,-0.16066431785533763
+8,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,2.1233317072585596
+8,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-2.2435062589434156
+8,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.32689309569679587
+8,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,0.0021226399214387243
+8,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,0.0520109496736155
+8,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.3078130353176967
+8,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.6160165262588033
+8,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.359870048994527
+8,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,0.20569165566800576
+8,half an hour earlier,flow matching,active ten-minute spells (count),0.0,-0.1351863550221099
+8,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,-0.1352133760369666
+8,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,-0.4488399930884927
+8,burstier,direct regression,middle of the day's steps (hour),0.0009953446173775235,-0.01795781321937449
+8,burstier,direct regression,best half hour (% of steps),1.4905209090441112,1.5444451451717962
+8,burstier,direct regression,active ten-minute spells (count),-6.569804169298799,-6.705509007687956
+8,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,-0.25981202549416643
+8,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,0.5338858841351334
+8,burstier,functional PCA,middle of the day's steps (hour),0.0009953446173775235,0.06336290729517435
+8,burstier,functional PCA,best half hour (% of steps),1.4905209090441112,-0.7031423831997333
+8,burstier,functional PCA,active ten-minute spells (count),-6.569804169298799,0.6681406611918299
+8,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,-0.11569064945804453
+8,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,-0.3966280294398849
+8,burstier,flow matching,middle of the day's steps (hour),0.0009953446173775235,-0.023780773201586197
+8,burstier,flow matching,best half hour (% of steps),1.4905209090441112,1.5317440829076208
+8,burstier,flow matching,active ten-minute spells (count),-6.569804169298799,-6.749842072015161
+9,no difference,direct regression,before 9 (% of steps),0.0,-0.5185240827569225
+9,no difference,direct regression,after 18 (% of steps),0.0,-0.3738914602750957
+9,no difference,direct regression,middle of the day's steps (hour),0.0,-0.027151212176567203
+9,no difference,direct regression,best half hour (% of steps),0.0,0.29125428023184896
+9,no difference,direct regression,active ten-minute spells (count),0.0,-0.18077210404752897
+9,no difference,functional PCA,before 9 (% of steps),0.0,-0.7255487148619374
+9,no difference,functional PCA,after 18 (% of steps),0.0,0.22814381258852648
+9,no difference,functional PCA,middle of the day's steps (hour),0.0,0.03380066500961607
+9,no difference,functional PCA,best half hour (% of steps),0.0,0.3914260596528976
+9,no difference,functional PCA,active ten-minute spells (count),0.0,-0.2571067593177511
+9,no difference,flow matching,before 9 (% of steps),0.0,-0.14165582123474416
+9,no difference,flow matching,after 18 (% of steps),0.0,-0.38271176052339284
+9,no difference,flow matching,middle of the day's steps (hour),0.0,-0.02949799796624285
+9,no difference,flow matching,best half hour (% of steps),0.0,0.1634781255709481
+9,no difference,flow matching,active ten-minute spells (count),0.0,-0.21773004843124869
+9,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,1.7359266296798517
+9,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.8609142991396537
+9,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.3592951912491972
+9,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,0.29231449702762985
+9,half an hour earlier,direct regression,active ten-minute spells (count),0.0,-0.18077210404752897
+9,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,1.8118570281908257
+9,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-2.486895755404678
+9,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.34571919943529894
+9,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,0.37927969792881183
+9,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,-0.28658664982101495
+9,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.1249172206116
+9,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.800601465463576
+9,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.37064964878845436
+9,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,0.1927533898679283
+9,half an hour earlier,flow matching,active ten-minute spells (count),0.0,-0.16487681617182565
+9,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,-0.5185240904866005
+9,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,-0.3738914637889982
+9,burstier,direct regression,middle of the day's steps (hour),0.00045752279573889587,-0.027526446379616137
+9,burstier,direct regression,best half hour (% of steps),1.4224367186471991,1.7446011210378165
+9,burstier,direct regression,active ten-minute spells (count),-6.564961044430406,-6.717091085287934
+9,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,-0.591214546337232
+9,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,0.386660968358998
+9,burstier,functional PCA,middle of the day's steps (hour),0.00045752279573889587,0.04090879349620293
+9,burstier,functional PCA,best half hour (% of steps),1.4224367186471991,-0.28884740478995347
+9,burstier,functional PCA,active ten-minute spells (count),-6.564961044430406,0.2095177932196252
+9,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,-0.3393368037783355
+9,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,-0.5076202095489922
+9,burstier,flow matching,middle of the day's steps (hour),0.00045752279573889587,-0.03707129857534958
+9,burstier,flow matching,best half hour (% of steps),1.4224367186471991,1.4677912645376527
+9,burstier,flow matching,active ten-minute spells (count),-6.564961044430406,-6.710254790482207
+10,no difference,direct regression,before 9 (% of steps),0.0,-0.8023218186436406
+10,no difference,direct regression,after 18 (% of steps),0.0,-0.39452658072329616
+10,no difference,direct regression,middle of the day's steps (hour),0.0,0.037290640805715494
+10,no difference,direct regression,best half hour (% of steps),0.0,0.18106887397176252
+10,no difference,direct regression,active ten-minute spells (count),0.0,-0.10228137772909449
+10,no difference,functional PCA,before 9 (% of steps),0.0,-1.4186182004360324
+10,no difference,functional PCA,after 18 (% of steps),0.0,-0.5249863694428034
+10,no difference,functional PCA,middle of the day's steps (hour),0.0,0.06850039913881267
+10,no difference,functional PCA,best half hour (% of steps),0.0,0.025065359817970506
+10,no difference,functional PCA,active ten-minute spells (count),0.0,0.011370814908401769
+10,no difference,flow matching,before 9 (% of steps),0.0,-0.18243662444474984
+10,no difference,flow matching,after 18 (% of steps),0.0,-0.35224154073636305
+10,no difference,flow matching,middle of the day's steps (hour),0.0,-0.013791594242279836
+10,no difference,flow matching,best half hour (% of steps),0.0,0.1590656082234825
+10,no difference,flow matching,active ten-minute spells (count),0.0,-0.08528111181301326
+10,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,1.3685627126261637
+10,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.798580312606515
+10,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.2835598564987959
+10,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,0.18007848399926182
+10,half an hour earlier,direct regression,active ten-minute spells (count),0.0,-0.10228137772909449
+10,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,1.0042829197028134
+10,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-3.1870268989626536
+10,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.2980437038964534
+10,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,0.00023429336731773106
+10,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,-0.0027374184038745
+10,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.0032568742006616
+10,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.5485194220306386
+10,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.32267591715337873
+10,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,0.19212950327546063
+10,half an hour earlier,flow matching,active ten-minute spells (count),0.0,-0.0410612760581175
+10,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,-0.8023218298828111
+10,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,-0.3945265932742724
+10,burstier,direct regression,middle of the day's steps (hour),0.0013589688260925961,0.03785193482987574
+10,burstier,direct regression,best half hour (% of steps),1.5013640792249923,1.635247225667828
+10,burstier,direct regression,active ten-minute spells (count),-6.580753842914298,-6.644421732495341
+10,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,-1.2557989420049447
+10,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,-0.23858282153907162
+10,burstier,functional PCA,middle of the day's steps (hour),0.0013589688260925961,0.07903216876971084
+10,burstier,functional PCA,best half hour (% of steps),1.5013640792249923,-0.6337585712958265
+10,burstier,functional PCA,active ten-minute spells (count),-6.580753842914298,0.5527479469361971
+10,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,-0.22844619926574236
+10,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,-0.452896879856421
+10,burstier,flow matching,middle of the day's steps (hour),0.0013589688260925961,-0.017849432129105492
+10,burstier,flow matching,best half hour (% of steps),1.5013640792249923,1.6392636882637448
+10,burstier,flow matching,active ten-minute spells (count),-6.580753842914298,-6.722678458622868
+11,no difference,direct regression,before 9 (% of steps),0.0,0.35988825984799866
+11,no difference,direct regression,after 18 (% of steps),0.0,-0.1044299608899697
+11,no difference,direct regression,middle of the day's steps (hour),0.0,-0.03326433855598962
+11,no difference,direct regression,best half hour (% of steps),0.0,0.1767824241509052
+11,no difference,direct regression,active ten-minute spells (count),0.0,-0.1728472995974793
+11,no difference,functional PCA,before 9 (% of steps),0.0,0.3494367866002266
+11,no difference,functional PCA,after 18 (% of steps),0.0,0.11202075530650148
+11,no difference,functional PCA,middle of the day's steps (hour),0.0,-0.0023174951590775807
+11,no difference,functional PCA,best half hour (% of steps),0.0,-0.014432961731222601
+11,no difference,functional PCA,active ten-minute spells (count),0.0,-0.19751526637186775
+11,no difference,flow matching,before 9 (% of steps),0.0,0.03469369121178144
+11,no difference,flow matching,after 18 (% of steps),0.0,-0.025508698627504846
+11,no difference,flow matching,middle of the day's steps (hour),0.0,-0.014916334094486674
+11,no difference,flow matching,best half hour (% of steps),0.0,0.14353977569565216
+11,no difference,flow matching,active ten-minute spells (count),0.0,-0.1669825226363445
+11,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.4401145493423195
+11,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.536042708470558
+11,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.3565104400183265
+11,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,0.17502863010110498
+11,half an hour earlier,direct regression,active ten-minute spells (count),0.0,-0.1728472995974793
+11,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,2.752070453870102
+11,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-2.532890044715311
+11,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.37977052896068414
+11,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,0.0047636470645474405
+11,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,-0.17603706043377554
+11,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.4119631752023283
+11,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.4540415548651655
+11,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.35749582252636086
+11,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,0.19673331253647106
+11,half an hour earlier,flow matching,active ten-minute spells (count),0.0,-0.14992630027374185
+11,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,0.35988825038216876
+11,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,-0.10442999705828623
+11,burstier,direct regression,middle of the day's steps (hour),0.0007580109563482649,-0.03209200978802122
+11,burstier,direct regression,best half hour (% of steps),1.4155649218757527,1.5278365841924557
+11,burstier,direct regression,active ten-minute spells (count),-6.53969256685618,-6.6454278142462595
+11,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,0.3795686280484633
+11,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,0.44851006554227013
+11,burstier,functional PCA,middle of the day's steps (hour),0.0007580109563482649,0.01686991525526179
+11,burstier,functional PCA,best half hour (% of steps),1.4155649218757527,-0.734084443699519
+11,burstier,functional PCA,active ten-minute spells (count),-6.53969256685618,0.42198357548957677
+11,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,0.07769311601486202
+11,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,0.06301126239180546
+11,burstier,flow matching,middle of the day's steps (hour),0.0007580109563482649,-0.0028724982781289893
+11,burstier,flow matching,best half hour (% of steps),1.4155649218757527,1.4354560293085534
+11,burstier,flow matching,active ten-minute spells (count),-6.53969256685618,-6.619288271214993
+12,no difference,direct regression,before 9 (% of steps),0.0,-0.13695593694928365
+12,no difference,direct regression,after 18 (% of steps),0.0,0.0005374398978436612
+12,no difference,direct regression,middle of the day's steps (hour),0.0,0.017537513540261156
+12,no difference,direct regression,best half hour (% of steps),0.0,0.036187109709443915
+12,no difference,direct regression,active ten-minute spells (count),0.0,-0.1525567537124904
+12,no difference,functional PCA,before 9 (% of steps),0.0,0.4638072432598494
+12,no difference,functional PCA,after 18 (% of steps),0.0,-0.3202891807543563
+12,no difference,functional PCA,middle of the day's steps (hour),0.0,-0.07027788978040157
+12,no difference,functional PCA,best half hour (% of steps),0.0,-0.12097077819358082
+12,no difference,functional PCA,active ten-minute spells (count),0.0,0.2322594230364287
+12,no difference,flow matching,before 9 (% of steps),0.0,-0.16446587527685183
+12,no difference,flow matching,after 18 (% of steps),0.0,0.04191236652978635
+12,no difference,flow matching,middle of the day's steps (hour),0.0,0.018300884804586352
+12,no difference,flow matching,best half hour (% of steps),0.0,0.0947023905453679
+12,no difference,flow matching,active ten-minute spells (count),0.0,-0.05959149294588335
+12,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,1.9829528109067722
+12,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.4223462774958753
+12,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.31095778185683715
+12,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,0.03581543496352464
+12,half an hour earlier,direct regression,active ten-minute spells (count),0.0,-0.1525567537124904
+12,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,2.920662241386995
+12,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-2.916741909723253
+12,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.45238263209091045
+12,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,-0.10983014559138113
+12,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,0.30827542640555905
+12,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.120328368781683
+12,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.211438811572447
+12,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.3087919590660106
+12,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,0.1590048975759778
+12,half an hour earlier,flow matching,active ten-minute spells (count),0.0,-0.04758896609812592
+12,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,-0.1369559330219977
+12,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,0.000537487320483962
+12,burstier,direct regression,middle of the day's steps (hour),0.0016246957745122176,0.017927502966036794
+12,burstier,direct regression,best half hour (% of steps),1.48199510537603,1.5136540080086318
+12,burstier,direct regression,active ten-minute spells (count),-6.592756369762055,-6.709154754163471
+12,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,0.5247285396453738
+12,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,-0.053567558691183924
+12,burstier,functional PCA,middle of the day's steps (hour),0.0016246957745122176,-0.057768918397336715
+12,burstier,functional PCA,best half hour (% of steps),1.48199510537603,-0.7636064820946481
+12,burstier,functional PCA,active ten-minute spells (count),-6.592756369762055,0.7812170983364919
+12,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,-0.3497398817654488
+12,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,0.005099006354998595
+12,burstier,flow matching,middle of the day's steps (hour),0.0016246957745122176,0.02847934717028054
+12,burstier,flow matching,best half hour (% of steps),1.48199510537603,1.349253737699474
+12,burstier,flow matching,active ten-minute spells (count),-6.592756369762055,-6.620551695093704
+13,no difference,direct regression,before 9 (% of steps),0.0,0.14976686184903643
+13,no difference,direct regression,after 18 (% of steps),0.0,0.037384068476070065
+13,no difference,direct regression,middle of the day's steps (hour),0.0,0.025056017598950275
+13,no difference,direct regression,best half hour (% of steps),0.0,-0.01294430941179725
+13,no difference,direct regression,active ten-minute spells (count),0.0,-0.14396000826152006
+13,no difference,functional PCA,before 9 (% of steps),0.0,-0.0015227352915096843
+13,no difference,functional PCA,after 18 (% of steps),0.0,0.47360402702705245
+13,no difference,functional PCA,middle of the day's steps (hour),0.0,0.047433659885932594
+13,no difference,functional PCA,best half hour (% of steps),0.0,-0.024355451575996456
+13,no difference,functional PCA,active ten-minute spells (count),0.0,-0.08001684565171616
+13,no difference,flow matching,before 9 (% of steps),0.0,0.028376086569592347
+13,no difference,flow matching,after 18 (% of steps),0.0,0.042904693297091484
+13,no difference,flow matching,middle of the day's steps (hour),0.0,0.006614202602868544
+13,no difference,flow matching,best half hour (% of steps),0.0,0.12303289343456747
+13,no difference,flow matching,active ten-minute spells (count),0.0,-0.24026110760160033
+13,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.2194288728516556
+13,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.2909809466254396
+13,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.290525881174156
+13,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,-0.013218677694810083
+13,half an hour earlier,direct regression,active ten-minute spells (count),0.0,-0.14396000826152006
+13,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,2.3227472825334066
+13,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-2.024793876323643
+13,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.30907701979020846
+13,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,-0.057057895953847505
+13,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,-0.04674668351231838
+13,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.300047946498191
+13,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.306768626772904
+13,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.31787066677083897
+13,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,0.17459541735244802
+13,half an hour earlier,flow matching,active ten-minute spells (count),0.0,-0.22678458622867972
+13,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,0.14976687053028342
+13,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,0.03738404390542116
+13,burstier,direct regression,middle of the day's steps (hour),-0.00024697325118869565,0.02528348268114658
+13,burstier,direct regression,best half hour (% of steps),1.4490650272659673,1.3538647297034747
+13,burstier,direct regression,active ten-minute spells (count),-6.535270583280691,-6.538613783530686
+13,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,-0.05420924872428994
+13,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,0.7832852660500145
+13,burstier,functional PCA,middle of the day's steps (hour),-0.00024697325118869565,0.07503947286198558
+13,burstier,functional PCA,best half hour (% of steps),1.4490650272659673,-0.7024396314627092
+13,burstier,functional PCA,active ten-minute spells (count),-6.535270583280691,0.5843335439039797
+13,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,-0.09666094873802653
+13,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,0.13365155327887437
+13,burstier,flow matching,middle of the day's steps (hour),-0.00024697325118869565,0.030224544277207038
+13,burstier,flow matching,best half hour (% of steps),1.4490650272659673,1.330509876590645
+13,burstier,flow matching,active ten-minute spells (count),-6.535270583280691,-6.77321541377132
+14,no difference,direct regression,before 9 (% of steps),0.0,-0.31990413934834105
+14,no difference,direct regression,after 18 (% of steps),0.0,-0.4980139505634723
+14,no difference,direct regression,middle of the day's steps (hour),0.0,-0.017794563720552742
+14,no difference,direct regression,best half hour (% of steps),0.0,-0.040976642166481184
+14,no difference,direct regression,active ten-minute spells (count),0.0,0.2114126022722675
+14,no difference,functional PCA,before 9 (% of steps),0.0,-0.5517361069280591
+14,no difference,functional PCA,after 18 (% of steps),0.0,-0.5894750158723371
+14,no difference,functional PCA,middle of the day's steps (hour),0.0,0.024721857521763382
+14,no difference,functional PCA,best half hour (% of steps),0.0,-0.14922219880518403
+14,no difference,functional PCA,active ten-minute spells (count),0.0,0.23983996630869656
+14,no difference,flow matching,before 9 (% of steps),0.0,-0.47919970688524915
+14,no difference,flow matching,after 18 (% of steps),0.0,-0.21071116950088278
+14,no difference,flow matching,middle of the day's steps (hour),0.0,0.017972285129830644
+14,no difference,flow matching,best half hour (% of steps),0.0,-0.18087131617170524
+14,no difference,flow matching,active ten-minute spells (count),0.0,0.2861655085281112
+14,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,1.907961637558263
+14,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.921805510299977
+14,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.3475343952923784
+14,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,-0.04047537749660328
+14,half an hour earlier,direct regression,active ten-minute spells (count),0.0,0.2114126022722675
+14,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,1.9392882117086576
+14,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-3.2922637326574375
+14,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.35542285237115
+14,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,-0.1454171257269028
+14,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,0.2585807538429143
+14,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,1.8614993722155702
+14,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.5220268535208805
+14,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.3203315968914881
+14,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,-0.1085416823869029
+14,half an hour earlier,flow matching,active ten-minute spells (count),0.0,0.26595072646873025
+14,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,-0.31990415286993223
+14,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,-0.49801394167717195
+14,burstier,direct regression,middle of the day's steps (hour),0.001453308334185723,-0.01587196425988859
+14,burstier,direct regression,best half hour (% of steps),1.3984014502090125,1.3752186347382263
+14,burstier,direct regression,active ten-minute spells (count),-6.519267214150347,-6.438521387705825
+14,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,-0.514702127034152
+14,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,-0.25882296368075997
+14,burstier,functional PCA,middle of the day's steps (hour),0.001453308334185723,0.04511964395909787
+14,burstier,functional PCA,best half hour (% of steps),1.3984014502090125,-0.8347046715389775
+14,burstier,functional PCA,active ten-minute spells (count),-6.519267214150347,0.832175194777848
+14,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,-0.30294348340148636
+14,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,-0.5467155993900288
+14,burstier,flow matching,middle of the day's steps (hour),0.001453308334185723,-0.0158432514338676
+14,burstier,flow matching,best half hour (% of steps),1.3984014502090125,1.122297702068513
+14,burstier,flow matching,active ten-minute spells (count),-6.519267214150347,-6.498210149505159
+15,no difference,direct regression,before 9 (% of steps),0.0,0.3717587062704962
+15,no difference,direct regression,after 18 (% of steps),0.0,0.3001300302226061
+15,no difference,direct regression,middle of the day's steps (hour),0.0,0.0035124046101562487
+15,no difference,direct regression,best half hour (% of steps),0.0,0.16022021848665097
+15,no difference,direct regression,active ten-minute spells (count),0.0,-0.159144073700179
+15,no difference,functional PCA,before 9 (% of steps),0.0,-0.08563601950908228
+15,no difference,functional PCA,after 18 (% of steps),0.0,0.6282611806337633
+15,no difference,functional PCA,middle of the day's steps (hour),0.0,0.07353286120523225
+15,no difference,functional PCA,best half hour (% of steps),0.0,0.020934310037150756
+15,no difference,functional PCA,active ten-minute spells (count),0.0,-0.24320909665192672
+15,no difference,flow matching,before 9 (% of steps),0.0,0.7525809953685305
+15,no difference,flow matching,after 18 (% of steps),0.0,0.2586828638590085
+15,no difference,flow matching,middle of the day's steps (hour),0.0,-0.03405147989587669
+15,no difference,flow matching,best half hour (% of steps),0.0,0.0684247213953833
+15,no difference,flow matching,active ten-minute spells (count),0.0,-0.03937671088650242
+15,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.3342559966960272
+15,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.0222595811472175
+15,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.3026965111497537
+15,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,0.1583215970776411
+15,half an hour earlier,direct regression,active ten-minute spells (count),0.0,-0.159144073700179
+15,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,2.220444989619895
+15,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-1.992598202685649
+15,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.2946957730316289
+15,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,-0.013450117206177213
+15,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,-0.21688776584544114
+15,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.879164417305693
+15,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.1155894639352204
+15,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.3538073582460513
+15,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,0.14485321095708298
+15,half an hour earlier,flow matching,active ten-minute spells (count),0.0,-0.04885238997683723
+15,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,0.37175870898919083
+15,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,0.3001300848766642
+15,burstier,direct regression,middle of the day's steps (hour),-0.00027338184123420405,0.004496623970601753
+15,burstier,direct regression,best half hour (% of steps),1.4827988005194566,1.6646331564741068
+15,burstier,direct regression,active ten-minute spells (count),-6.549589387239418,-6.571952608867228
+15,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,-0.039609800998328525
+15,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,0.9070743373634527
+15,burstier,functional PCA,middle of the day's steps (hour),-0.00027338184123420405,0.08524725052941612
+15,burstier,functional PCA,best half hour (% of steps),1.4827988005194566,-0.5966065578600742
+15,burstier,functional PCA,active ten-minute spells (count),-6.549589387239418,0.3015371657190988
+15,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,0.45456747826783817
+15,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,0.3491618362338426
+15,burstier,flow matching,middle of the day's steps (hour),-0.00027338184123420405,0.010026084837435752
+15,burstier,flow matching,best half hour (% of steps),1.4827988005194566,1.4524652747608735
+15,burstier,flow matching,active ten-minute spells (count),-6.549589387239418,-6.576331859338808
+16,no difference,direct regression,before 9 (% of steps),0.0,0.503763778131397
+16,no difference,direct regression,after 18 (% of steps),0.0,-0.45916975409588134
+16,no difference,direct regression,middle of the day's steps (hour),0.0,-0.1012907872880879
+16,no difference,direct regression,best half hour (% of steps),0.0,-0.15268034096799848
+16,no difference,direct regression,active ten-minute spells (count),0.0,-0.00493485377674735
+16,no difference,functional PCA,before 9 (% of steps),0.0,0.877670335550806
+16,no difference,functional PCA,after 18 (% of steps),0.0,-0.31529627624639617
+16,no difference,functional PCA,middle of the day's steps (hour),0.0,-0.1276672193465653
+16,no difference,functional PCA,best half hour (% of steps),0.0,-0.10829784782391993
+16,no difference,functional PCA,active ten-minute spells (count),0.0,0.005474836807749
+16,no difference,flow matching,before 9 (% of steps),0.0,0.22666607157398475
+16,no difference,flow matching,after 18 (% of steps),0.0,-0.3781859410320423
+16,no difference,flow matching,middle of the day's steps (hour),0.0,-0.04327572007643746
+16,no difference,flow matching,best half hour (% of steps),0.0,-0.03976344481259365
+16,no difference,flow matching,active ten-minute spells (count),0.0,0.015161086544535692
+16,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.691382916684225
+16,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.84669259537855
+16,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.4204581402080305
+16,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,-0.15505264741906086
+16,half an hour earlier,direct regression,active ten-minute spells (count),0.0,-0.00493485377674735
+16,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,3.4877592506505057
+16,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-2.8762847245073413
+16,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.504714592473016
+16,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,-0.12089472260116815
+16,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,-0.02021478205938092
+16,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.7063111288151265
+16,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.7155099889441168
+16,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.3895834460000739
+16,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,-0.06943706205860833
+16,half an hour earlier,flow matching,active ten-minute spells (count),0.0,0.1052853232259423
+16,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,0.5037637672296557
+16,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,-0.4591697407527098
+16,burstier,direct regression,middle of the day's steps (hour),0.0012025089567118084,-0.10065885582378417
+16,burstier,direct regression,best half hour (% of steps),1.4150899760867506,1.2075464219512133
+16,burstier,direct regression,active ten-minute spells (count),-6.592966940408507,-6.613902191848316
+16,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,0.8682880505445824
+16,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,0.028995860611498493
+16,burstier,functional PCA,middle of the day's steps (hour),0.0012025089567118084,-0.10727659248830103
+16,burstier,functional PCA,best half hour (% of steps),1.4150899760867506,-0.8612454132956472
+16,burstier,functional PCA,active ten-minute spells (count),-6.592966940408507,0.6908822910086334
+16,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,0.17539373092600236
+16,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,-0.37862222294886155
+16,burstier,flow matching,middle of the day's steps (hour),0.0012025089567118084,-0.06054698588834052
+16,burstier,flow matching,best half hour (% of steps),1.4150899760867506,1.0217930891241607
+16,burstier,flow matching,active ten-minute spells (count),-6.592966940408507,-6.365340071594019
+17,no difference,direct regression,before 9 (% of steps),0.0,-0.033498467856577396
+17,no difference,direct regression,after 18 (% of steps),0.0,1.0065982046351432
+17,no difference,direct regression,middle of the day's steps (hour),0.0,0.0817860710413576
+17,no difference,direct regression,best half hour (% of steps),0.0,-0.19957520100679482
+17,no difference,direct regression,active ten-minute spells (count),0.0,0.011311606344104969
+17,no difference,functional PCA,before 9 (% of steps),0.0,0.050132833461573455
+17,no difference,functional PCA,after 18 (% of steps),0.0,1.1569362989871481
+17,no difference,functional PCA,middle of the day's steps (hour),0.0,0.09130893771271045
+17,no difference,functional PCA,best half hour (% of steps),0.0,-0.3032321924307492
+17,no difference,functional PCA,active ten-minute spells (count),0.0,0.40850705411665617
+17,no difference,flow matching,before 9 (% of steps),0.0,0.02595900570546686
+17,no difference,flow matching,after 18 (% of steps),0.0,0.6557488645853646
+17,no difference,flow matching,middle of the day's steps (hour),0.0,0.06580426144432415
+17,no difference,flow matching,best half hour (% of steps),0.0,-0.1666572967823513
+17,no difference,flow matching,active ten-minute spells (count),0.0,0.09791535060012634
+17,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.03120318411108
+17,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-1.5301897948567897
+17,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.24223773455044995
+17,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,-0.20182920843309932
+17,half an hour earlier,direct regression,active ten-minute spells (count),0.0,0.011311606344104969
+17,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,2.3784259090522224
+17,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-1.4730673285282623
+17,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.28265765876062027
+17,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,-0.2966484873844877
+17,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,0.3954516740366393
+17,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.379620451702049
+17,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-1.7018879468749002
+17,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.2796909706780923
+17,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,-0.09936861458992466
+17,half an hour earlier,flow matching,active ten-minute spells (count),0.0,0.1271846704569383
+17,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,-0.03349847169752718
+17,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,1.006598198414679
+17,burstier,direct regression,middle of the day's steps (hour),8.561831333209537e-05,0.08201468685526209
+17,burstier,direct regression,best half hour (% of steps),1.4544020534986608,1.2568125379528432
+17,burstier,direct regression,active ten-minute spells (count),-6.528321751947779,-6.550208277263522
+17,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,0.0841493011527774
+17,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,1.3942010397739988
+17,burstier,functional PCA,middle of the day's steps (hour),8.561831333209537e-05,0.10464538483714443
+17,burstier,functional PCA,best half hour (% of steps),1.4544020534986608,-0.9484142835376529
+17,burstier,functional PCA,active ten-minute spells (count),-6.528321751947779,1.0250579069277743
+17,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,-0.13313748992874344
+17,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,0.9951415336333126
+17,burstier,flow matching,middle of the day's steps (hour),8.561831333209537e-05,0.09179799870568753
+17,burstier,flow matching,best half hour (% of steps),1.4544020534986608,1.0527970475147046
+17,burstier,flow matching,active ten-minute spells (count),-6.528321751947779,-6.462413139608339
+18,no difference,direct regression,before 9 (% of steps),0.0,-0.045589076003322515
+18,no difference,direct regression,after 18 (% of steps),0.0,-0.689596910321099
+18,no difference,direct regression,middle of the day's steps (hour),0.0,-0.0724063524428907
+18,no difference,direct regression,best half hour (% of steps),0.0,0.23534728771291386
+18,no difference,direct regression,active ten-minute spells (count),0.0,-0.4232326841305222
+18,no difference,functional PCA,before 9 (% of steps),0.0,0.053308431621152653
+18,no difference,functional PCA,after 18 (% of steps),0.0,-0.31849938079106815
+18,no difference,functional PCA,middle of the day's steps (hour),0.0,-0.04333918363298279
+18,no difference,functional PCA,best half hour (% of steps),0.0,0.15318934050291214
+18,no difference,functional PCA,active ten-minute spells (count),0.0,-0.3592335228469151
+18,no difference,flow matching,before 9 (% of steps),0.0,-0.11096728861160972
+18,no difference,flow matching,after 18 (% of steps),0.0,-0.8534192115407899
+18,no difference,flow matching,middle of the day's steps (hour),0.0,-0.06511149122388729
+18,no difference,flow matching,best half hour (% of steps),0.0,0.2631889225254621
+18,no difference,flow matching,active ten-minute spells (count),0.0,-0.27963781848810276
+18,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.098062291841133
+18,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-3.1248260193173647
+18,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.3952943953724064
+18,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,0.2357791560583322
+18,half an hour earlier,direct regression,active ten-minute spells (count),0.0,-0.4232326841305222
+18,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,2.6030523349129093
+18,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-3.047851662023117
+18,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.4223444116926722
+18,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,0.15825322356527438
+18,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,-0.34133501789850496
+18,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.3386053382395606
+18,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-3.085014768670174
+18,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.4001846140302954
+18,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,0.31914542556247505
+18,half an hour earlier,flow matching,active ten-minute spells (count),0.0,-0.33943988208043796
+18,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,-0.045589074769849636
+18,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,-0.6895968774564373
+18,burstier,direct regression,middle of the day's steps (hour),0.0007208361436907167,-0.0706066990356312
+18,burstier,direct regression,best half hour (% of steps),1.4737906374601433,1.7154770946957996
+18,burstier,direct regression,active ten-minute spells (count),-6.553169088229101,-6.919710513685991
+18,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,0.13335770586891316
+18,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,-0.09015837457954853
+18,burstier,functional PCA,middle of the day's steps (hour),0.0007208361436907167,-0.029566234019960717
+18,burstier,functional PCA,best half hour (% of steps),1.4737906374601433,-0.5405744432900885
+18,burstier,functional PCA,active ten-minute spells (count),-6.553169088229101,0.29711518214360916
+18,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,0.21603560550434067
+18,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,-0.6911820569638133
+18,burstier,flow matching,middle of the day's steps (hour),0.0007208361436907167,-0.07981565829936892
+18,burstier,flow matching,best half hour (% of steps),1.4737906374601433,1.71813635488137
+18,burstier,flow matching,active ten-minute spells (count),-6.553169088229101,-6.728785007369972
+19,no difference,direct regression,before 9 (% of steps),0.0,0.19221360937901727
+19,no difference,direct regression,after 18 (% of steps),0.0,0.0376254185852902
+19,no difference,direct regression,middle of the day's steps (hour),0.0,-0.025458492685402588
+19,no difference,direct regression,best half hour (% of steps),0.0,-0.045456593698127226
+19,no difference,direct regression,active ten-minute spells (count),0.0,0.04552151889331424
+19,no difference,functional PCA,before 9 (% of steps),0.0,0.03698595521193663
+19,no difference,functional PCA,after 18 (% of steps),0.0,0.8255307946352903
+19,no difference,functional PCA,middle of the day's steps (hour),0.0,0.04814123283752539
+19,no difference,functional PCA,best half hour (% of steps),0.0,-0.20081953378788378
+19,no difference,functional PCA,active ten-minute spells (count),0.0,0.25247420509580965
+19,no difference,flow matching,before 9 (% of steps),0.0,0.24909317938544517
+19,no difference,flow matching,after 18 (% of steps),0.0,-0.10477266966352465
+19,no difference,flow matching,middle of the day's steps (hour),0.0,-0.02800915068094801
+19,no difference,flow matching,best half hour (% of steps),0.0,-0.04750124609133738
+19,no difference,flow matching,active ten-minute spells (count),0.0,0.004000842282585807
+19,half an hour earlier,direct regression,before 9 (% of steps),2.160103161285666,2.363825426656092
+19,half an hour earlier,direct regression,after 18 (% of steps),-2.4076214823522775,-2.395705825622653
+19,half an hour earlier,direct regression,middle of the day's steps (hour),-0.32451274123309215,-0.3471961346254735
+19,half an hour earlier,direct regression,best half hour (% of steps),-0.0005111722450151923,-0.04619444019851368
+19,half an hour earlier,direct regression,active ten-minute spells (count),0.0,0.04552151889331424
+19,half an hour earlier,functional PCA,before 9 (% of steps),2.160103161285666,2.3952426265449884
+19,half an hour earlier,functional PCA,after 18 (% of steps),-2.4076214823522775,-1.8786141479345393
+19,half an hour earlier,functional PCA,middle of the day's steps (hour),-0.32451274123309215,-0.32668957339254334
+19,half an hour earlier,functional PCA,best half hour (% of steps),-0.0005111722450151923,-0.21055008216471932
+19,half an hour earlier,functional PCA,active ten-minute spells (count),0.0,0.24742050958096443
+19,half an hour earlier,flow matching,before 9 (% of steps),2.160103161285666,2.494289275321154
+19,half an hour earlier,flow matching,after 18 (% of steps),-2.4076214823522775,-2.3871838685391347
+19,half an hour earlier,flow matching,middle of the day's steps (hour),-0.32451274123309215,-0.35097188399496976
+19,half an hour earlier,flow matching,best half hour (% of steps),-0.0005111722450151923,-0.008636171765275374
+19,half an hour earlier,flow matching,active ten-minute spells (count),0.0,0.003790271636133923
+19,burstier,direct regression,before 9 (% of steps),8.827035978522345e-09,0.19221360641161028
+19,burstier,direct regression,after 18 (% of steps),1.6892804029760067e-08,0.03762538573170836
+19,burstier,direct regression,middle of the day's steps (hour),0.0006661962348525068,-0.023542393449151003
+19,burstier,direct regression,best half hour (% of steps),1.4279826020725102,1.3634228835097697
+19,burstier,direct regression,active ten-minute spells (count),-6.546430827542641,-6.627955752086734
+19,burstier,functional PCA,before 9 (% of steps),8.827035978522345e-09,0.11347597215336525
+19,burstier,functional PCA,after 18 (% of steps),1.6892804029760067e-08,1.0528630560956223
+19,burstier,functional PCA,middle of the day's steps (hour),0.0006661962348525068,0.05711055794002863
+19,burstier,functional PCA,best half hour (% of steps),1.4279826020725102,-0.8758283372517051
+19,burstier,functional PCA,active ten-minute spells (count),-6.546430827542641,0.7963781848810276
+19,burstier,flow matching,before 9 (% of steps),8.827035978522345e-09,0.22703648682771074
+19,burstier,flow matching,after 18 (% of steps),1.6892804029760067e-08,0.06383729279420598
+19,burstier,flow matching,middle of the day's steps (hour),0.0006661962348525068,-0.017148763407959698
+19,burstier,flow matching,best half hour (% of steps),1.4279826020725102,1.1560911283816615
+19,burstier,flow matching,active ten-minute spells (count),-6.546430827542641,-6.522425773847126

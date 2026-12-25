@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: Please cite this report if you use the code or results.
+title: "Same Steps, Different Days: Household Income and the Shape of Daily Walking"
+type: software
+authors:
+  - family-names: Merilehto
+    given-names: Juhani
+    affiliation: "University of Turku, Faculty of Technology; University of Vaasa, School of Management"
+  - family-names: Oja
+    given-names: Samuli
+    affiliation: "Jamk University of Applied Sciences, School of Health and Social Studies, Likes"
+date-released: "2026-12-25"
+license: MIT
