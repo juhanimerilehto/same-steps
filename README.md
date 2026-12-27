@@ -29,6 +29,12 @@ python src/run_all.py data
 
 `--quick` runs one simulation repetition as a test. Both runs need an NVIDIA GPU with about 4 GB of free memory for flow matching, and the full run takes hours. New results go to `results_new`, so the deposited ones stay untouched. See [`data/README.md`](data/README.md) for the data.
 
+The registered analysis can be rehearsed on the exploration sample. It refuses the locked sample without the link of the published plan, [`PREREGISTRATION.md`](PREREGISTRATION.md):
+
+```powershell
+python src/confirm.py data --rehearsal --out results_new
+```
+
 To rebuild the report's tables and numbers from the deposited results, no data or GPU needed:
 
 ```powershell
@@ -41,10 +47,12 @@ latexmk -pdf same-steps.tex
 
 | Path | What it holds |
 |---|---|
+| `PREREGISTRATION.md` | The analysis plan, fixed before the locked data are opened |
 | `src/sd_common.py` | Valid days, day summaries and the three methods |
 | `src/explore.py` | Income differences with intervals; realism test |
 | `src/simulate.py` | Known-answer simulation |
 | `src/profiles.py` | Average day by income group |
+| `src/confirm.py` | The registered analysis; locked until registration |
 | `src/example_days.py`, `src/figure.py` | Made-up example days and the figure |
 | `tools/nhanes_to_parquet.py` | Converts the PhysioNet files |
 | `src/run_all.py` | Runs everything in order |

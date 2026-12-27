@@ -22,7 +22,7 @@
 \and Samuli Oja\\[2pt]
 \small Jamk University of Applied Sciences,\\
 \small School of Health and Social Studies, Likes}
-\date{Technical report, exploratory stage. Draft of 25 December 2026}
+\date{Technical report, exploratory stage. Draft of 26 December 2026}
 
 \begin{document}
 \maketitle
@@ -123,6 +123,12 @@ Scenario & Summary & Truth & Bias & RMSE & Bias & RMSE & Bias & RMSE\\
 \end{tabular}
 \end{table}
 
+\subsection{The planned confirmation}
+\label{sec:plan}
+The registered analysis will test two of the five summaries in the locked half of the people: fewer steps before 9:00 with lower income (H1) and a later middle of the day's steps (H2). Regression is the main method, with 2\,000 resamples of people. The locked half should give similar precision: a half-width of \PlanMornHalf{} percentage points for H1 and \PlanMidHalf{} hours for H2. Differences of \PlanMornPower{} points and \PlanMidPower{} hours would be found with 80\% power. Flow matching and FPCA are repeated with 50 resamples.
+
+The script adds four checks. For the share of steps before 9:00, survey weights give \PlanWt{} points (\PlanWtCi), and ages 25 to 64 give \PlanWork{} (\PlanWorkCi). The gap is seen on weekdays, \PlanWd{} (\PlanWdCi), but not clearly on weekends, \PlanWe{} (\PlanWeCi), as one would expect if work schedules were behind it. We ran the script on the exploration half with two refits of the generators instead of 50, and also, without the generators, along the path that will open the locked sample, with exploration data in its place. Both reproduce the estimates of this report. Without the link of a registration, the script refuses the locked data.
+
 \section{Discussion}
 Among adults with similar step counts, those with lower income take fewer of their steps early in the morning. The likely explanations are mundane: working hours, shift work, unemployment, commuting and caring duties. Our data include none of these in the model, so the difference should not be read as an effect of money. It does show that equal step totals can conceal different days, which matters for advice that assumes a free morning.
 
@@ -131,7 +137,7 @@ On method, the result is mixed. If the aim is a realistic day, flow matching is 
 \subsection*{Limitations}
 \begin{itemize}
 \item The results are exploratory and unregistered, and no correction was made for looking at five summaries.
-\item The sample is restricted to people who average 8\,000--12\,000 steps and wore the device almost continuously. It does not represent all adults, and survey weights were not applied.
+\item The sample is restricted to people who average 8\,000--12\,000 steps and wore the device almost continuously. It does not represent all adults. Survey weights were applied only as a check (Section~\ref{sec:plan}).
 \item Employment and working hours are not adjusted for.
 \item Step counts from the wrist are estimates and depend on the algorithm. Only one algorithm was used.
 \item Intervals rest on 25 resamples and the simulation on \SimReps{} repetitions, because each flow matching fit takes time. Both numbers should be larger in the confirmatory study.

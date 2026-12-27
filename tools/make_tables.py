@@ -55,3 +55,21 @@ for k, lab in (("real", "Real days"), ("flow matching", "Flow matching"), ("func
     v["Zero" + {"real": "Real", "flow matching": "Flow", "functional PCA": "Pca"}[k]] = f"{w.zero_share:.0f}"
 (T / "realism.tex").write_text("\n".join(L) + END)
 save_numbers(v)
+
+
+# the rehearsal of the registered analysis (src/confirm.py --rehearsal), run on the exploration sample
+q = pd.read_csv(R / "confirm_rehearsal.csv")
+
+
+def plan(name, quantity, d=1, f=1, share=0.3, **where):
+    """Estimate, interval, and the half-width expected in the locked sample, which is (1 - share) / share times as large."""
+    w = q[q.quantity == quantity]
+    for k, x in where.items(): w = w[w[k] == x]
+    w = w.iloc[0]; half = f * (w.hi - w.lo) / 2 * np.sqrt(share / (1 - share))
+    p[name], p[name + "Ci"], p[name + "Half"], p[name + "Power"] = num(f * w.estimate, d), f"{num(f * w.lo, d)} to {num(f * w.hi, d)}", num(half, d), num(half * 2.8 / 1.96, d)
+
+
+p = {}
+plan("PlanMorn", "H1 before 9 (% of steps)", 1, share=0.5, method="regression"); plan("PlanMid", "H2 middle of the day's steps (hour)", 2, share=0.5, method="regression")
+plan("PlanWt", "before 9 (% of steps)", 1, share=0.5, method="regression, survey weights"); plan("PlanWd", "before 9 (% of steps)", 1, share=0.5, method="regression, weekdays only"); plan("PlanWe", "before 9 (% of steps)", 1, share=0.5, method="regression, weekends only"); plan("PlanWork", "before 9 (% of steps)", 1, share=0.5, method="regression, ages 25 to 64")
+with open(T / "numbers.tex", "a") as h: h.write("".join(f"\\newcommand{{\\{k}}}{{{x}}}\n" for k, x in p.items()))
